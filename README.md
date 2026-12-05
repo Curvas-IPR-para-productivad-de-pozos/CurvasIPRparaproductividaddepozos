@@ -1,0 +1,1 @@
+# Curvas-IPR-para-productividad-de-pozos
